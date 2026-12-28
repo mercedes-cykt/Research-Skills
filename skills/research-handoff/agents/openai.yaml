@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研工作交接"
+  short_description: "保存研究依据和工作断点，在新对话或其他工具中核实进度并继续研究"
+  default_prompt: "使用 $research-handoff 为当前研究生成交接文档，保留决策依据、验证状态、工作断点和下一步，并给出新对话启动词。"

@@ -1,0 +1,28 @@
+# Private handoffs and local session state
+handoff/
+HANDOFF.md
+HANDOFF_*.md
+.agents/
+.claude/
+.codex/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# Build outputs, caches and editor files
+dist/
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
