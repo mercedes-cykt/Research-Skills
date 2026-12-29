@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献精读与证据核对"
+  short_description: "按问题精读单篇论文，核对图表、数据与适用范围，提炼可复用的科研笔记"
+  default_prompt: "使用 $literature-review 精读这篇论文，按证据位置说明结论、局限和对我研究的启发，先在对话中回答。"

@@ -1,5 +1,10 @@
 # Changelog · 更新记录
 
+## Unreleased · 未发布
+
+- Added the [literature-review](skills/literature-review/SKILL.md) and [literature-manager](skills/literature-manager/SKILL.md) previews for critical reading, explicit library updates and evidence synthesis. The optional index audit is read-only.
+- 新增文献精读与文献库管理预览版，支持从图表核对到双索引入库和专题整理。[模拟示例](examples/literature-workflow.md)展示了两项技能如何共用一份笔记。
+
 ## [v1.0.0](https://github.com/mercedes-cykt/Research-Skills/releases/tag/v1.0.0) · 2026-12-28
 
 First release of the collection. 首次发布科研技能库。

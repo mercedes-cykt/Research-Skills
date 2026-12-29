@@ -9,6 +9,18 @@
 | 技能 | 用途 | 版本 |
 | --- | --- | --- |
 | [research-handoff · 科研工作交接](skills/research-handoff/SKILL.md) | 换对话、设备或 AI 工具时，保留研究决策的依据、最后核实的结果和接下来要做的检查。 | [1.0.0](https://github.com/mercedes-cykt/Research-Skills/releases/tag/v1.0.0) |
+| [literature-review · 文献精读](skills/literature-review/SKILL.md) | 逐篇核对图表、补充材料与关键数字，辨析结论边界，形成结构化笔记。 | 0.1.0 预览版 |
+| [literature-manager · 文献库管理](skills/literature-manager/SKILL.md) | 检索文献库，按需查重入库、维护主题与时间双索引、整合专题及研究切入点。 | 0.1.0 预览版 |
+
+## 从精读一篇论文到整理专题
+
+从源码的 `skills/` 目录按[安装指南](docs/installation.md)复制所需技能，可分别使用。两项预览技能不包含在 v1.0.0 交接包内。日常使用无需数据库，可选的只读检查器使用 Python 3.10 及以上版本的标准库。
+
+> 先读这篇论文，看看图表能否支持作者的结论，只在对话里讲。
+
+> 把刚才这篇收进文献库，放在两个相关主题下，再看看对原有专题的判断有什么影响。
+
+精读端提供证据，管理端查重后保存一份笔记并同步主题入口和阅读日期。需要修订旧专题时再明确提出。[查看两项技能的协作示例](examples/literature-workflow.md)。
 
 ## 第一次交接
 

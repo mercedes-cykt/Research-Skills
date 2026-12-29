@@ -9,6 +9,18 @@ A personal collection of [Agent Skills](https://agentskills.io/specification) fo
 | Skill | What it does | Version |
 | --- | --- | --- |
 | [research-handoff](skills/research-handoff/SKILL.md) | Capture the last verified result, why a decision changed, and what to check next when you switch chats, devices, or AI tools. | [1.0.0](https://github.com/mercedes-cykt/Research-Skills/releases/tag/v1.0.0) |
+| [literature-review](skills/literature-review/SKILL.md) | Check specific papers against figures, tables and supplements. Draft a structured note and identify what the evidence can support. | 0.1.0 preview |
+| [literature-manager](skills/literature-manager/SKILL.md) | Search a Markdown library, file notes on request, reconcile topic and reading indexes, and synthesize evidence across papers. | 0.1.0 preview |
+
+## Try the literature workflow
+
+Copy either or both skill folders from `skills/` following the [folder installation instructions](docs/installation.md). The preview skills are separate from the v1.0.0 handoff release. They work without a database. The optional read-only index checker uses Python 3.10+ and the standard library.
+
+> Read the paper and check whether its figures support the conclusion. Keep the draft in this chat.
+
+> Now add it to my library. Link it under both relevant topics, then tell me whether it changes my existing synthesis.
+
+The review supplies evidence. The manager checks the paper's identity, files a single note, and records the reading date. It updates an existing synthesis only when you ask. [See a worked example in Chinese](examples/literature-workflow.md).
 
 ## Try a handoff
 

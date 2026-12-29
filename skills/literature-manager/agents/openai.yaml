@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献库管理与专题整合"
+  short_description: "检索和维护 Markdown 文献库，查重入库、同步双索引、整合专题与课题切入点"
+  default_prompt: "使用 $literature-manager 只读检查当前文献库，核对笔记、专题、主题索引与阅读记录，列出有证据的问题。"
